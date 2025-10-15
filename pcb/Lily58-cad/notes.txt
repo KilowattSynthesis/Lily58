@@ -1,0 +1,2 @@
+Copies from build products of https://github.com/KilowattSynthesis/Chicago-Steno-Thumb-Key-CAD
+
